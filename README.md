@@ -227,3 +227,10 @@ TestFlight purchases also go through the sandbox, signed in with the tester's ow
 
 Edit mode tests cover the purchase rules. Add the package to `testables` in the project's `Packages/manifest.json`
 to see them in the Test Runner.
+
+## License
+
+Copyright (C) 2026-2026 Serhii Chechui (WTFGames).
+
+Hephaestus Purchasing is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/)
+(`MPL-2.0`). See [LICENSE.md](LICENSE.md) for the full text.

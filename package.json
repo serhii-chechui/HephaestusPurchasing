@@ -1,6 +1,7 @@
 {
   "name": "com.wtfgames.hephaestus.purchasing",
   "version": "1.0.0",
+  "license": "MPL-2.0",
   "displayName": "Hephaestus Purchasing",
   "description": "Hephaestus Purchasing is a part of the Hephaestus Core framework that sells in-app products through Unity IAP: consumables, non-consumables and restore.",
   "unity": "2022.3",
